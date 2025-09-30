@@ -1,0 +1,131 @@
+﻿@{
+    ViewData["Title"] = "Política de Privacidad";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-lg-10 mx-auto">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="text-center mb-0"><i class="fas fa-shield-alt me-2"></i>Política de Privacidad</h2>
+                </div>
+                <div class="card-body p-5">
+                    <div class="mb-4">
+                        <h4 class="text-primary">Última actualización: @DateTime.Now.ToString("dd/MM/yyyy")</h4>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">1. Información que Recopilamos</h3>
+                        <p>En nuestra aplicación, recopilamos la siguiente información:</p>
+                        <ul>
+                            <li><strong>Información de registro:</strong> Nombre, dirección de correo electrónico</li>
+                            <li><strong>Información de uso:</strong> Fecha y hora de acceso, páginas visitadas</li>
+                            <li><strong>Datos de sesión:</strong> Información necesaria para mantener su sesión activa</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">2. Uso de la Información</h3>
+                        <p>Utilizamos su información para los siguientes propósitos:</p>
+                        <ul>
+                            <li>Proveer y mantener nuestro servicio</li>
+                            <li>Autenticar usuarios y gestionar accesos</li>
+                            <li>Mejorar la experiencia del usuario</li>
+                            <li>Comunicarnos con usted sobre actualizaciones</li>
+                            <li>Prevenir fraudes y abusos</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">3. Protección de Datos</h3>
+                        <p>Implementamos las siguientes medidas de seguridad:</p>
+                        <ul>
+                            <li>Encriptación de contraseñas</li>
+                            <li>Acceso restringido a bases de datos</li>
+                            <li>Protocolos de seguridad SSL/TLS</li>
+                            <li>Actualizaciones regulares de seguridad</li>
+                            <li>Backups periódicos de la información</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">4. Almacenamiento de Información</h3>
+                        <p>Los datos se almacenan en:</p>
+                        <ul>
+                            <li><strong>Base de datos local:</strong> SQL Server con medidas de seguridad</li>
+                            <li><strong>Duración:</strong> Mientras su cuenta esté activa en el sistema</li>
+                            <li><strong>Eliminación:</strong> Puede solicitar la eliminación de sus datos en cualquier momento</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">5. Cookies y Tecnologías Similares</h3>
+                        <p>Utilizamos cookies para:</p>
+                        <ul>
+                            <li>Mantener la sesión del usuario activa</li>
+                            <li>Recordar preferencias de navegación</li>
+                            <li>Mejorar el rendimiento de la aplicación</li>
+                        </ul>
+                        <p class="mt-3">Puede deshabilitar las cookies desde la configuración de su navegador.</p>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">6. Compartición de Información</h3>
+                        <p><strong>No compartimos, vendemos ni alquilamos su información personal</strong> a terceros, excepto en los siguientes casos:</p>
+                        <ul>
+                            <li>Cuando sea requerido por ley</li>
+                            <li>Para proteger nuestros derechos legales</li>
+                            <li>En caso de fusión o adquisición de la empresa</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">7. Sus Derechos</h3>
+                        <p>Usted tiene derecho a:</p>
+                        <ul>
+                            <li>Acceder a sus datos personales</li>
+                            <li>Rectificar información incorrecta</li>
+                            <li>Eliminar su cuenta y datos asociados</li>
+                            <li>Oponerse al tratamiento de sus datos</li>
+                            <li>Portabilidad de datos</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">8. Cambios en esta Política</h3>
+                        <p>Nos reservamos el derecho de actualizar esta política de privacidad. Le notificaremos sobre cualquier cambio:</p>
+                        <ul>
+                            <li>Publicando la nueva política en esta página</li>
+                            <li>Enviando una notificación por correo electrónico</li>
+                            <li>Mostrando un aviso destacado en la aplicación</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h3 class="text-primary mb-3">9. Contacto</h3>
+                        <p>Si tiene preguntas sobre esta política de privacidad, puede contactarnos:</p>
+                        <ul>
+                            <li><strong>Correo electrónico:</strong> privacidad@tuempresa.com</li>
+                            <li><strong>Teléfono:</strong>  (+506) 8635-3090</li>
+                            <li><strong>Dirección:</strong> Curridabat, San Jose, Costa Rica</li>
+                        </ul>
+                    </div>
+
+                    <div class="alert alert-info mt-4">
+                        <h5 class="alert-heading"><i class="fas fa-info-circle me-2"></i>Información Importante</h5>
+                        <p class="mb-0">Al utilizar nuestra aplicación, usted acepta los términos de esta política de privacidad. Si no está de acuerdo con alguno de estos términos, por favor no utilice nuestros servicios.</p>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <a href="@Url.Action("Index", "Home")" class="btn btn-primary me-3">
+                            <i class="fas fa-home me-2"></i>Volver al Inicio
+                        </a>
+                        <button onclick="window.print()" class="btn btn-outline-primary">
+                            <i class="fas fa-print me-2"></i>Imprimir Política
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
